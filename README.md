@@ -1,16 +1,44 @@
-## Hi there 👋
+# Hi there, I'm Maleeha Laeeq 👋
 
-<!--
-**maleeha001/maleeha001** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 **BS Computer Science Student** at the University of Gujrat
 
-Here are some ideas to get you started:
+## 👩‍💻 About Me
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+I am currently learning software development and strengthening my programming fundamentals through academic coursework and hands-on projects.
+
+I enjoy solving problems, writing clean code, and continuously improving my skills by building practical applications.
+
+---
+
+## 🌱 Currently Learning
+
+- C++
+- Object-Oriented Programming (OOP)
+- Data Structures & Algorithms
+- Git & GitHub
+
+---
+
+## 🛠️ Skills
+
+- C
+- C++
+- Object-Oriented Programming
+- Problem Solving
+- Git
+- GitHub
+
+---
+
+## 🚀 Current Goal
+
+Build practical projects, strengthen my programming foundation, and grow as a software developer through continuous learning.
+
+---
+
+## 📫 Connect with Me
+
+- LinkedIn: https://www.linkedin.com/in/maleeha-laeeq
+- GitHub: https://github.com/maleeha001
+
+Thanks for visiting my profile! 😊
